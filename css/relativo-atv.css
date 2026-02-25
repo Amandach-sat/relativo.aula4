@@ -1,0 +1,74 @@
+#fundo{
+    position: relative;
+    width: 1010px;
+    height: 650px;
+    background-color: rgb(214, 138, 138);
+    margin: auto;
+    margin-top: 10px;
+
+}
+#camada1{
+    position: relative;
+    width: 1000px;
+    height: 150px;
+    background-color: rgb(133, 233, 210);
+    color:black;
+    text-align: center;
+    padding: 5px;
+    float: left;
+}
+#camada2{
+    position: relative;
+    width: 1000px;
+    height: 450px;
+    background-color: rgb(164, 219, 230);
+    color: white;
+    padding: 5px;
+    clear: left;
+}
+#camada3{
+    position: absolute;
+    width: 690px;
+    height: 460px;
+    background-color: rgb(152, 153, 152);
+    color: black;
+    top: 160px;
+    left: 150px;
+    z-index: 2;;
+    
+}
+#camada4{
+    position: absolute;
+    width: 155px;
+    height: 155px;
+    background-color: rgb(255, 255, 255);
+    color: black;
+    top: 160px;
+    left: 845px;
+    z-index: 2;
+}
+#camada5{
+    position: absolute;
+    width: 155px;
+    height: 155px;
+    background-color: rgb(255, 255, 255);
+    color: black;
+    top: 320px;
+    left: 845px;
+    z-index: 2;
+}
+#foto{
+    position: absolute;
+    top: 500px;
+    left: 700px;
+    z-index: 3;
+}
+#camada6{
+    position: relative;
+    width: 1000px;
+    height: 30px;
+    background-color: rgb(4, 190, 241);
+    color:black;
+    padding: 5px;
+    
+}
